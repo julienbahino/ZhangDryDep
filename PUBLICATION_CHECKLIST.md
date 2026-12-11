@@ -30,7 +30,7 @@ Statut : version scientifique publiée et archivée.
 - [x] Conservation des résultats numériques, scripts, figures et documents scientifiques.
 - [x] Ajout du badge DOI dans le README.
 - [x] Actualisation du fichier `CITATION.cff` avec le DOI spécifique et la date effective de publication.
-- [ ] Recalcul des empreintes SHA256 après les modifications documentaires postérieures à la publication.
+- [x] Recalcul des empreintes SHA256 après les modifications documentaires postérieures à la publication (export local du 11 décembre 2026).
 - [ ] Vérification finale des empreintes sur un nouvel export GitHub.
 
 ## Autorisations et réserves scientifiques

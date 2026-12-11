@@ -93,8 +93,8 @@ Third-party materials and datasets remain subject to their respective rights and
 
 If you use ZhangDryDep in your research, please cite:
 
-Bahino, J. *ZhangDryDep* (Version 1.0.0) [Computer software]. https://github.com/julienbahino/ZhangDryDep
+Bahino, J. (2026). *ZhangDryDep* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25086137
 
 Author ORCID: https://orcid.org/0000-0001-9324-9443
 
-A permanent DOI will be added following archival on Zenodo.
+DOI for all versions: https://doi.org/10.5281/zenodo.25086136
