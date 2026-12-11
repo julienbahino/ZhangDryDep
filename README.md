@@ -1,5 +1,7 @@
 # ZhangDryDep v1.0.0
 
+[![DOI](https://zenodo.org/badge/github/1492134139.svg)](https://doi.org/10.5281/zenodo.25086136)
+
 Hourly resistance-based model for gaseous dry deposition of NO₂, O₃, SO₂, NH₃ and HNO₃, driven by ERA5 meteorology.
 
 Developed by **Julien Bahino**, Université Félix Houphouët-Boigny (LASMES), Côte d'Ivoire.
