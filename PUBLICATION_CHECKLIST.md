@@ -1,28 +1,83 @@
+
 # Publication checklist — ZhangDryDep v1.0.0
 
 Dernière actualisation : 11 décembre 2026.
+Statut : version scientifique publiée et archivée.
+
+## Identification de la publication
+
+- Logiciel : ZhangDryDep
+- Version : v1.0.0
+- Auteur : Julien Bahino
+- Affiliation : Université Félix Houphouët-Boigny (LASMES), Côte d'Ivoire
+- ORCID : https://orcid.org/0000-0001-9324-9443
+- Licence du code original : MIT
+- Date de publication : 11 décembre 2026
+- Dépôt GitHub : https://github.com/julienbahino/ZhangDryDep
+- Release : https://github.com/julienbahino/ZhangDryDep/releases/tag/v1.0.0
+- DOI de la version v1.0.0 : https://doi.org/10.5281/zenodo.25086137
+- DOI de toutes les versions : https://doi.org/10.5281/zenodo.25086136
 
 ## Consolidation technique
 
-- [x] Auteur unique : Julien Bahino ; affiliation et ORCID renseignés.
+- [x] Auteur unique, affiliation et ORCID renseignés.
 - [x] Licence MIT pour le code original.
-- [x] Dépôt privé créé sur GitHub.
-- [x] README unique à la racine ; métadonnées de citation présentes.
-- [x] Test de régression local des quatre configurations sur Lamto 2002 (journal `test_log.txt` : 8 760 heures par configuration ; écart annuel maximal 8,33 × 10⁻¹⁷ cm/s).
-- [x] Corrections appliquées dans le dernier export GitHub ; archive ZIP intacte et 48 empreintes SHA256 conformes avant actualisation de cette checklist.
-- [x] Empreintes recalculées après actualisation de cette checklist ; code scientifique et résultats inchangés.
+- [x] Dépôt GitHub créé et rendu public.
+- [x] README unique à la racine du dépôt.
+- [x] Quatre configurations documentées : ZDD-REF, ZDD-PHYS, ZDD-STAT et ZDD-NIT.
+- [x] Test de régression local des quatre configurations sur Lamto 2002, documenté dans `test_log.txt` : 8 760 heures par configuration ; écart annuel maximal de 8,33 × 10⁻¹⁷ cm/s.
+- [x] Contrôle antérieur de 48 empreintes SHA256 sur l'export consolidé.
+- [x] Conservation des résultats numériques, scripts, figures et documents scientifiques.
+- [x] Ajout du badge DOI dans le README.
+- [x] Actualisation du fichier `CITATION.cff` avec le DOI spécifique et la date effective de publication.
+- [ ] Recalcul des empreintes SHA256 après les modifications documentaires postérieures à la publication.
+- [ ] Vérification finale des empreintes sur un nouvel export GitHub.
 
 ## Autorisations et réserves scientifiques
 
-- [x] Contrôle de l’historique Git et des droits de redistribution déclaré effectué par l’auteur (case de suivi cochée le 11 décembre 2026 ; contrôle indépendant non réalisé à partir du ZIP). Ne jamais publier les identifiants CDS.
-- [ ] Vérifier les références provisoires et documenter les réserves scientifiques avant soumission. Les références numérisées restent `approved=0` ; absence de validation indépendante ; aucun candidat ne satisfait tous les critères stricts ; paramétrisation urbaine non implémentée.
+- [x] Contrôle de l'historique Git et des droits de redistribution déclaré effectué par l'auteur le 11 décembre 2026. Aucun contrôle indépendant de l'intégralité de l'historique Git n'a été réalisé à partir du ZIP.
+- [x] Documentation des limites scientifiques de la version publiée.
+- [ ] Vérification définitive des références bibliographiques numérisées avant soumission du manuscrit.
+- [ ] Consolidation des paramétrisations physiques nécessitant une vérification bibliographique complémentaire.
+- [ ] Évaluation indépendante à partir de données observationnelles appropriées.
+
+Les références numérisées restent `approved=0`. Aucun candidat ne satisfait simultanément tous les critères stricts de comparaison. Les climatologies publiées constituent des références issues de modèles et non une validation observationnelle indépendante.
+
+Les identifiants CDS ne doivent jamais être publiés. Les données météorologiques ERA5 brutes ne sont pas redistribuées dans cette archive.
 
 ## Publication et archivage
 
-- [ ] Téléverser les deux fichiers actualisés sur GitHub et vérifier les empreintes du nouvel export.
-- [ ] Autoriser explicitement le passage du dépôt en public après confirmation des droits et de l’absence de secrets dans l’historique.
-- [ ] Connecter le dépôt à Zenodo.
-- [ ] Créer le tag `v1.0.0` et la release GitHub correspondante.
-- [ ] Vérifier l’archivage Zenodo et le DOI réellement attribué ; actualiser les métadonnées de citation et la date effective de publication, puis recalculer les empreintes si des fichiers changent.
+- [x] Autorisation de publication du dépôt.
+- [x] Passage du dépôt GitHub en accès public.
+- [x] Connexion du dépôt GitHub à Zenodo.
+- [x] Activation de l'archivage automatique.
+- [x] Création du tag `v1.0.0`.
+- [x] Publication de la release scientifique GitHub.
+- [x] Archivage de la version v1.0.0 sur Zenodo.
+- [x] Attribution du DOI spécifique : 10.5281/zenodo.25086137.
+- [x] Attribution du DOI générique : 10.5281/zenodo.25086136.
+- [x] Publication en accès ouvert dans la catégorie Software.
+- [x] Référencement OpenAIRE affiché sur Zenodo.
+- [ ] Confirmation de l'archivage dans Software Heritage.
 
-Les contrôles d’intégrité portent sur le dernier export ZIP disponible, non sur l’état distant en temps réel. Les tests numériques sont documentés par le journal archivé ; ils n’ont pas été relancés lors de cette actualisation documentaire.
+## Perspectives scientifiques
+
+- [ ] Finalisation de la comparaison avec Adon et al. (2013) et Donnou et al. (2026).
+- [ ] Développement de la paramétrisation urbaine pour Abidjan et Cotonou.
+- [ ] Simulation des vitesses de dépôt sec en milieu urbain.
+- [ ] Estimation des flux de dépôt sec de NO2, NH3 et HNO3.
+- [ ] Finalisation et soumission du manuscrit scientifique associé.
+
+## Politique de versionnement
+
+La version v1.0.0 constitue la première version scientifique publiée de ZhangDryDep, avec Lamto 2002 comme cas de référence.
+
+L'archive Zenodo publiée le 11 décembre 2026 doit être conservée intacte. Les modifications documentaires postérieures à la publication sont suivies sur la branche `main` du dépôt GitHub.
+
+Les développements scientifiques ultérieurs feront l'objet de versions distinctes, documentées et archivées.
+
+## Note de traçabilité
+
+Les contrôles d'intégrité antérieurs portent sur les exports ZIP effectivement examinés et non sur l'état distant du dépôt en temps réel.
+
+Les tests numériques sont documentés par les journaux archivés. Ils n'ont pas été relancés lors de cette actualisation documentaire.
