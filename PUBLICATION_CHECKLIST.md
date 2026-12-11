@@ -1,9 +1,13 @@
-# Publication checklist (French)
+# Publication checklist — ZhangDryDep v1.0.0
 
-- Confirmer les auteurs, affiliations, contributions et droits sur le code et les tableaux dérivés.
-- Choisir une licence (MIT proposée, non attribuée). Vérifier les conditions ERA5 et les droits des références numérisées.
-- Créer un dépôt GitHub vide, d'abord privé pour relecture, puis public après accord.
-- Depuis ce dossier : `git init -b main`, `git add .`, `git commit -m "Prepare ZhangDryDep v1.0.0"`, `git remote add origin https://github.com/VOTRE_COMPTE/ZhangDryDep.git`, `git push -u origin main`.
-- Après validation, rendre public, créer le tag `git tag -a v1.0.0 -m "Research release"`, puis `git push origin v1.0.0` et créer la Release GitHub.
-- Connecter le dépôt à Zenodo si souhaité, archiver la release et ajouter le DOI réellement attribué au manuscrit et au fichier CITATION.cff.
-- Ne jamais publier les identifiants CDS. Vérifier les références provisoires avant soumission.
+- [x] Auteur unique : Julien Bahino ; affiliation et ORCID renseignés.
+- [x] Licence MIT pour le code original.
+- [x] Dépôt privé créé sur GitHub.
+- [x] Consolidation locale : README unique, métadonnées et SHA256 actualisés.
+- [x] Test de régression local des quatre configurations sur Lamto 2002.
+- [ ] Appliquer les corrections au dépôt distant et télécharger de nouveau le ZIP pour contrôler les empreintes.
+- [ ] Confirmer les droits sur le code et les tableaux dérivés, les conditions ERA5 et les droits des références numérisées.
+- [ ] Vérifier les références provisoires et documenter les réserves scientifiques avant soumission.
+- [ ] Contrôler l’historique Git pour exclure les secrets ; ne jamais publier les identifiants CDS.
+- [ ] Autoriser le passage en public, créer le tag v1.0.0 et la release GitHub.
+- [ ] Archiver sur Zenodo, ajouter le DOI réellement attribué et la date effective de publication aux métadonnées.

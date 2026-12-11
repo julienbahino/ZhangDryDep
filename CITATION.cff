@@ -8,6 +8,7 @@ authors:
     affiliation: "Université Félix Houphouët-Boigny, LASMES, Côte d'Ivoire"
     orcid: "https://orcid.org/0000-0001-9324-9443"
 version: "1.0.0"
+license: MIT
 repository-code: "https://github.com/julienbahino/ZhangDryDep"
 abstract: >
   An hourly resistance-based model for gaseous dry deposition
