@@ -1,8 +1,26 @@
 cff-version: 1.2.0
-message: "Please cite this software and the accompanying manuscript. Author list must be confirmed before publication."
-title: ZhangDryDep
-version: 1.0.0
+message: "If you use ZhangDryDep in your research, please cite this software."
+title: "ZhangDryDep"
 type: software
 authors:
-  - family-names: Bahino
-    given-names: Dagaud Julien Eymard
+  - given-names: Julien
+    family-names: Bahino
+    affiliation: "Université Félix Houphouët-Boigny, LASMES, Côte d'Ivoire"
+    orcid: "https://orcid.org/0000-0001-9324-9443"
+version: "1.0.0"
+repository-code: "https://github.com/julienbahino/ZhangDryDep"
+abstract: >
+  An hourly resistance-based model for gaseous dry deposition
+  of NO2, O3, SO2, NH3 and HNO3, driven by ERA5 meteorology.
+  Version 1.0.0 includes four model configurations and
+  reproducible simulations for Lamto, Côte d'Ivoire, in 2002.
+keywords:
+  - dry deposition
+  - atmospheric chemistry
+  - reactive nitrogen
+  - air pollution
+  - ammonia
+  - ERA5
+  - resistance model
+  - West Africa
+  - reproducible research
