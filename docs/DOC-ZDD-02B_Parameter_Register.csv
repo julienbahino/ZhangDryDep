@@ -1,0 +1,41 @@
+﻿ID;Parameter;Value_unit;Source_status_decision
+PAR-001;"κ ; g";"0,40 ; 9,81 m/s²";"C — constantes usuelles ; beta.py, legacy."
+PAR-002;"R air ; cp";"287,05 J/kg/K ; 1004 J/kg/K";C — air sec, valeurs constantes.
+PAR-003;"ν ; pr";"1,5 × 10⁻⁵ m²/s ; 1";"C — viscosité constante ; pr=1 supprime le facteur additionnel. Adon annexe A4, audit EXP19a."
+PAR-004;floor;0,01 / 0,10 / 0,15 m/s;"C — plan EXP23 ; 0,10 documenté pour savane dans audit Adon A ; 0,15 test, pas une borne mesurée."
+PAR-005;height;2 m;"C — hauteur de référence ; Donnou 1,5 m : comparabilité à tester."
+PAR-006;LAI;2–4 m²/m²;"C — somme pondérée ERA5 puis écrêtage ; ne pas confondre avec LAI mesuré."
+PAR-007;z0;0,13–0,20 m;"B/C — Donnou S3, plage vérifiée ; interpolation linéaire selon LAI propre au code."
+PAR-008;aero = legacy;q limité à ±2 m⁻¹;"C — protection numérique ; ψ stable −5x, instable 2 ln[(1+√(1−16x))/2]."
+PAR-009;aero = Dclip;zq limité à ±1;"C/D — coefficient log 0,74 ; ψ stable −4,7x, instable 1,48 ln[(1+√(1−9x))/2]. Reconstruction, pas Adon exact."
+PAR-010;rstmin;150 s/m (legacy 160);"B/C — Donnou S3 : 150 ; 160 historique."
+PAR-011;brs;32 W/m²;"B — Donnou S3 ; cohérence avec unité du rayonnement."
+PAR-012;Tmin / Topt / Tmax;0 / 31,5 / 50 °C;"B — Donnou S3 ; fT nul hors intervalle."
+PAR-013;bvpd;0,10 / 0,30 / 0,40 kPa⁻¹;"B/C/D — S3 donne 0,30/0,10 sans attribution claire ; 0,40 extension."
+PAR-014;ψc1 / ψc2;−1,6 / −2,4 MPa;B — Donnou S3.
+PAR-015;ψ radiatif;−0,72 − 0,0013 SR MPa;"C/D — proxy empirique ; audit EXP19a ; pas de potentiel hydrique mesuré."
+PAR-016;Dwater;2,5 × 10⁻⁵ m²/s;"C/D — référence diffusivité eau ; source exacte à retrouver."
+PAR-017;plancher Gs;10⁻²⁵ m/s;"C — protection contre division par zéro ; fermeture quasi totale."
+PAR-018;VPD / RH;"Tetens : 0,6108 ; 17,27 ; 237,3";"C/D — kPa, T en °C ; RH bornée 0–100 %, VPD ≥0 ; provenance exacte à vérifier."
+PAR-019;radiation;"WN-ST ; legacy";"C/D — WN-ST fixé dans factoriel ; partition visible/IR et géométrie à auditer contre Weiss–Norman."
+PAR-020;NO₂;"D=1,5e−5 ; α=0 ; β=0,8 ; Rm=0/100 s/m";"D — valeurs du code ; table primaire des propriétés à retrouver. Rm=0/100 : hypothèse EXP23."
+PAR-021;O₃;"D=1,5e−5 ; α=0 ; β=1 ; Rm=0 s/m";"D — valeurs du code ; table primaire des propriétés à retrouver. Ne pas ajuster aux climatologies."
+PAR-022;SO₂;"D=1,2e−5 ; α=1 ; β=0 ; Rm=0 s/m";"D — valeurs du code ; table primaire des propriétés à retrouver. Ne pas ajuster aux climatologies."
+PAR-023;NH₃;"D=2,3e−5 ; α=1 ; β=0 ; Rm=0 s/m";"D — valeurs du code ; table primaire des propriétés à retrouver. Ne pas ajuster aux climatologies."
+PAR-024;HNO₃;"D=1,1e−5 ; α=10 ; β=10 ; Rm=0 s/m";"D — valeurs du code ; table primaire des propriétés à retrouver. Ne pas ajuster aux climatologies."
+PAR-025;Rac0;10–40 m/s*;"B/C — Donnou S3 valeurs ; interpolation selon LAI. *Unité déduite de Rac=Rac0 LAI^0,25/u*²."
+PAR-026;O₃ cuticule sèche / humide;4000 / 200 m/s × s/m*;"B — Donnou S3 ; *coefficients sans dimension si u* en m/s et R en s/m."
+PAR-027;O₃ sol;200 s/m;B — Donnou S3.
+PAR-028;SO₂ cuticule;"1000 sec ; 50 pluie ; 100 autre humide";"D — coefficients code ; minima sec 100 et humide 20 s/m, provenance à confirmer."
+PAR-029;SO₂ sol;"50 pluie ; 100 rosée ; 200 sec s/m";"D — code ; dépendance au pH non représentée."
+PAR-030;cutfactor;0,5 / 1 / 2;"C — facteur multiplicatif exploratoire ; pas intervalle bibliographique."
+PAR-031;hno3_floor;"0 ; variante 10 s/m";"C/D — audit Adon p.11369 ; 0 signifie aucun plancher additionnel ; fractions avant plancher."
+PAR-032;rain;tp > 0,1 mm/h;C — seuil code.
+PAR-033;storage;≥ 0,05 mm;C — seuil réservoir cutané ERA5.
+PAR-034;recent;6 h;C — mémoire pluie, fenêtre glissante.
+PAR-035;dew;"Tskin ≤ Td + 0,5 K ; SR < 20 W/m²";C — proxy avec stockage et absence de pluie récente.
+PAR-036;Wst;clip[(SR−200)/800, 0, 0,5];"B/C — supplément Donnou, formulation humide ; zéro si sec."
+PAR-037;RH coefficient;0,03 par point de %;"C/D — exponentielle cuticule ; vérifier source et convention RH."
+PAR-038;géométrie solaire;"milieu heure −0,5 h ; μmin 0,05";C — approximation et protection près horizon.
+PAR-039;WN-ST;"600, 720, 1320 W/m² ; coefficients 0,185 / 0,06 ; 0,4 / 0,6";"D — constantes de partition du code ; audit primaire Weiss–Norman nécessaire."
+PAR-040;WN-ST feuilles;"0,5 ; 0,7/0,8 ; 0,07 ; seuil 200 W/m²";"D — extinction et diffusion empiriques ; vérifier équations et conservation radiative."

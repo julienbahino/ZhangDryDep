@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying manuscript. Author list must be confirmed before publication."
+title: ZhangDryDep
+version: 1.0.0
+type: software
+authors:
+  - family-names: Bahino
+    given-names: Dagaud Julien Eymard

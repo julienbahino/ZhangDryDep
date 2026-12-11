@@ -1,0 +1,13 @@
+{
+  "floor": 0.01,
+  "pr": 1.0,
+  "radiation": "WN-ST",
+  "rstmin": 150.0,
+  "bvpd": 0.1,
+  "rmno": 0.0,
+  "aero": "legacy",
+  "height": 2.0,
+  "hno3_floor": 0.0,
+  "cutfactor": 1.0,
+  "dew": true
+}

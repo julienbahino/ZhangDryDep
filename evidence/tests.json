@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "point": [
+    6.25,
+    -5.0
+  ],
+  "inputs": [
+    {
+      "file": "Lamto_2002_01.zip",
+      "sha256": "b06ac7004ed1456ff46f8e8c3f616406bf2bc0e3e29d05eb44eaf920cf6f881c",
+      "hours": 744
+    },
+    {
+      "file": "Lamto_2002_02.zip",
+      "sha256": "916108ca9cb93f054a3df5bc0605f8f4733e978a2b63e80cc8d136e7b81290ac",
+      "hours": 672
+    },
+    {
+      "file": "Lamto_2002_03.zip",
+      "sha256": "89cae5427147e826bcc5a5427c0d01c45a0b5354cb13b420883cb61e3f4776bd",
+      "hours": 744
+    },
+    {
+      "file": "Lamto_2002_04.zip",
+      "sha256": "07f8af1ea7362c065fc9d1679c13ffefd41b4f5a2e5584601970ef736bebe147",
+      "hours": 720
+    },
+    {
+      "file": "Lamto_2002_05.zip",
+      "sha256": "4d35e723ed621727b9ee52aa529184274de6cc1ee2285fa595ebdcf33e4ce0c1",
+      "hours": 744
+    },
+    {
+      "file": "Lamto_2002_06.zip",
+      "sha256": "6f31eb690bd524c9ed496633f23e85086de80ff9cc8bf17a6585ac1d5f90a92b",
+      "hours": 720
+    },
+    {
+      "file": "Lamto_2002_07.zip",
+      "sha256": "ebd36a2ea81fa0f131bc08de0997f681838120d87a070753e18771b6e6c0b38b",
+      "hours": 744
+    },
+    {
+      "file": "Lamto_2002_08.zip",
+      "sha256": "9f59495666cf728d1daec7bcee97c9c7c7affdd48aaaba4ed20455cbd7dc100e",
+      "hours": 744
+    },
+    {
+      "file": "Lamto_2002_09.zip",
+      "sha256": "e94aea4aba078c8b4dfdd7235deef2308d91c6199a1821e2f8446fb62be09671",
+      "hours": 720
+    },
+    {
+      "file": "Lamto_2002_10.zip",
+      "sha256": "c3c5cde36e7c28e10121bc87bc3e81ded4c75d56c56071922706717607d3d8d3",
+      "hours": 744
+    },
+    {
+      "file": "Lamto_2002_11.zip",
+      "sha256": "49652267dd6850425f5067784027bb1c6d674953ac321d54629a19f10beb700d",
+      "hours": 720
+    },
+    {
+      "file": "Lamto_2002_12.zip",
+      "sha256": "fc7b6ea68fd5db148a03a0627a77ab43b2f2e627fb0dbcdd9fcbf319a72abd59",
+      "hours": 744
+    }
+  ],
+  "tests": {
+    "ZDD-PHYS": {
+      "hours": 8760,
+      "annual_max_error": 8.326672684688674e-17,
+      "friction_clipped": 0.3373287671232877,
+      "stability_clipped": 0.19486301369863013,
+      "NH3_zero_compensation": true,
+      "NH3_emission": true
+    },
+    "ZDD-STAT": {
+      "hours": 8760,
+      "annual_max_error": 8.326672684688674e-17,
+      "friction_clipped": 0.7450913242009133,
+      "stability_clipped": 0.11141552511415526,
+      "NH3_zero_compensation": true,
+      "NH3_emission": true
+    },
+    "ZDD-REF": {
+      "hours": 8760,
+      "annual_max_error": 5.551115123125783e-17,
+      "friction_clipped": 0.0005707762557077625,
+      "stability_clipped": 0.11518264840182649,
+      "NH3_zero_compensation": true,
+      "NH3_emission": true
+    },
+    "ZDD-NIT": {
+      "hours": 8760,
+      "annual_max_error": 5.551115123125783e-17,
+      "friction_clipped": 0.7450913242009133,
+      "stability_clipped": 0.11141552511415526,
+      "NH3_zero_compensation": true,
+      "NH3_emission": true
+    }
+  },
+  "mosaic_algebra": true
+}

@@ -1,0 +1,34 @@
+{
+  "ZDD-PHYS": {
+    "hours": 8760,
+    "annual_max_error": 8.326672684688674e-17,
+    "friction_clipped": 0.3373287671232877,
+    "stability_clipped": 0.19486301369863013,
+    "NH3_zero_compensation": true,
+    "NH3_emission": true
+  },
+  "ZDD-STAT": {
+    "hours": 8760,
+    "annual_max_error": 8.326672684688674e-17,
+    "friction_clipped": 0.7450913242009133,
+    "stability_clipped": 0.11141552511415526,
+    "NH3_zero_compensation": true,
+    "NH3_emission": true
+  },
+  "ZDD-REF": {
+    "hours": 8760,
+    "annual_max_error": 5.551115123125783e-17,
+    "friction_clipped": 0.0005707762557077625,
+    "stability_clipped": 0.11518264840182649,
+    "NH3_zero_compensation": true,
+    "NH3_emission": true
+  },
+  "ZDD-NIT": {
+    "hours": 8760,
+    "annual_max_error": 5.551115123125783e-17,
+    "friction_clipped": 0.7450913242009133,
+    "stability_clipped": 0.11141552511415526,
+    "NH3_zero_compensation": true,
+    "NH3_emission": true
+  }
+}

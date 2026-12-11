@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.cdsapirc
+.env
+ERA5_Lamto/
+output/
+*.nc
+*.part
+*.zip

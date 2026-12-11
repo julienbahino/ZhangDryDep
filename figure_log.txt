@@ -1,0 +1,29 @@
+series    gas 
+Adon      HNO3    12
+          NH3     12
+          NO2     12
+          O3      12
+          SO2     12
+Donnou    O3      12
+ZDD-NIT   HNO3    12
+          NH3     12
+          NO2     12
+          O3      12
+          SO2     12
+ZDD-PHYS  HNO3    12
+          NH3     12
+          NO2     12
+          O3      12
+          SO2     12
+ZDD-REF   HNO3    12
+          NH3     12
+          NO2     12
+          O3      12
+          SO2     12
+ZDD-STAT  HNO3    12
+          NH3     12
+          NO2     12
+          O3      12
+          SO2     12
+dtype: int64
+312 values verified

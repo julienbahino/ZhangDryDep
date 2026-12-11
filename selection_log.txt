@@ -1,0 +1,36 @@
+strict exploratory pareto constrained 0 72 53 16
+                  config  floor  pr radiation  rstmin  bvpd  rmno   aero  height  hno3_floor  cutfactor   dew  worst_NRMSE  mean_NRMSE  strict_count  exploratory_count  pareto  constrained  urban_worst  urban_mean  passed  stability_clipped  friction_clipped  error  old_worst  old_mean  rank  old_rank
+F-U15-AD-B40-M000-C10-W1   0.15 1.0     WN-ST   150.0   0.4     0  Dclip     2.0         0.0        1.0  True    18.338901   13.976270             2                  6    True        False    17.831931   12.918367    True           0.111416          0.745091    NaN  17.798674 13.791795     1         1
+F-U15-AD-B40-M000-C10-W0   0.15 1.0     WN-ST   150.0   0.4     0  Dclip     2.0         0.0        1.0 False    18.703749   13.717357             2                  6    True        False    18.703749   12.912714    True           0.111416          0.745091    NaN  17.931974 13.547909     2         2
+F-U15-AL-B40-M000-C10-W1   0.15 1.0     WN-ST   150.0   0.4     0 legacy     2.0         0.0        1.0  True    19.406152   16.181169             2                  6    True        False    19.406152   16.554603    True           0.000000          0.745091    NaN  18.653354 16.059541     3         3
+                  config  floor  pr radiation  rstmin  bvpd  rmno   aero  height  hno3_floor  cutfactor  dew  worst_NRMSE  mean_NRMSE  strict_count  exploratory_count  pareto  constrained  urban_worst  urban_mean  passed  stability_clipped  friction_clipped  error  old_worst  old_mean  rank  old_rank
+F-U10-AD-B30-M000-C10-W1    0.1 1.0     WN-ST   150.0   0.3     0  Dclip     2.0         0.0        1.0 True    22.902093   18.788132             1                  6    True         True    22.902093   20.375345    True           0.194863          0.337329    NaN  23.248796 18.722341     9        14
+F-U10-AL-B10-M000-C10-W1    0.1 1.0     WN-ST   150.0   0.1     0 legacy     2.0         0.0        1.0 True    27.715748   18.372574             2                  6   False         True    27.715748   18.251986    True           0.057763          0.337329    NaN  28.066750 18.182223    40        55
+F-U10-AL-B10-M100-C10-W1    0.1 1.0     WN-ST   150.0   0.1   100 legacy     2.0         0.0        1.0 True    27.715748   20.507565             2                  6   False         True    27.715748   22.521968    True           0.057763          0.337329    NaN  28.066750 20.228826    41        55
+                  config  floor  pr radiation  rstmin  bvpd  rmno  aero  height  hno3_floor  cutfactor  dew  worst_NRMSE  mean_NRMSE  strict_count  exploratory_count  pareto  constrained  urban_worst  urban_mean  passed  stability_clipped  friction_clipped  error  old_worst  old_mean  rank  old_rank
+F-U15-AD-B30-M000-C10-W1   0.15 1.0     WN-ST   150.0   0.3     0 Dclip     2.0         0.0        1.0 True    26.059079   11.976917             4                  6    True        False    11.068413    9.382903    True           0.111416          0.745091    NaN  25.097708 11.586167    27        21
+                       config  wins_all  wins_constrained
+206  F-U15-AD-B40-M000-C10-W1      1251                 0
+207  F-U15-AD-B40-M000-C10-W0       747                 0
+170  F-U15-AL-B40-M000-C10-W1         2                 0
+0    F-U01-AL-B10-M000-C05-W1         0                 0
+4    F-U01-AL-B10-M000-C20-W1         0                 0
+                       config  wins_all  wins_constrained
+122  F-U10-AD-B30-M000-C10-W1         0              2000
+0    F-U01-AL-B10-M000-C05-W1         0                 0
+2    F-U01-AL-B10-M000-C10-W1         0                 0
+1    F-U01-AL-B10-M000-C05-W0         0                 0
+4    F-U01-AL-B10-M000-C20-W1         0                 0
+                  config source  gas        NMB     NRMSE        r      MAE     RMSE        MFB       MFE  FAC2
+F-U10-AD-B30-M000-C10-W1   Adon HNO3 -22.438803 22.902093 0.932933 0.266461 0.271962 -25.138102 25.138102 100.0
+F-U10-AD-B30-M000-C10-W1   Adon  NH3 -16.717347 17.953829 0.935591 0.085676 0.092013 -17.804929 17.804929 100.0
+F-U10-AD-B30-M000-C10-W1   Adon  NO2 -19.457487 20.270112 0.946907 0.054319 0.056587 -21.419348 21.419348 100.0
+F-U10-AD-B30-M000-C10-W1   Adon   O3 -19.408078 20.139965 0.934772 0.057416 0.059581 -21.508780 21.508780 100.0
+F-U10-AD-B30-M000-C10-W1   Adon  SO2 -18.956298 19.728290 0.922457 0.079932 0.083188 -20.871098 20.871098 100.0
+F-U10-AD-B30-M000-C10-W1 Donnou   O3   8.783773 11.734502 0.861448 0.021954 0.025718   8.219882  9.622745 100.0
+F-U15-AD-B40-M000-C10-W1   Adon HNO3  -6.326358  9.551312 0.789618 0.097676 0.113422  -6.098874  8.342900 100.0
+F-U15-AD-B40-M000-C10-W1   Adon  NH3  -9.872471 11.371859 0.944011 0.052207 0.058281 -10.042471 10.496321 100.0
+F-U15-AD-B40-M000-C10-W1   Adon  NO2 -17.084472 17.831931 0.943053 0.047694 0.049781 -18.873225 18.873225 100.0
+F-U15-AD-B40-M000-C10-W1   Adon   O3 -15.947894 16.700351 0.936857 0.047179 0.049405 -17.621289 17.621289 100.0
+F-U15-AD-B40-M000-C10-W1   Adon  SO2  -8.685533 10.063264 0.932289 0.036624 0.042433  -8.885342  8.885342 100.0
+F-U15-AD-B40-M000-C10-W1 Donnou   O3  13.454363 18.338901 0.715389 0.034413 0.040193  12.103998 14.546694 100.0

@@ -1,0 +1,18 @@
+from pathlib import Path
+import numpy as np,pandas as pd,hashlib,json
+P=Path(__file__).resolve().parent
+c=pd.read_csv(P/'candidates.csv'); q=pd.read_csv(P/'checks.csv'); m=pd.read_csv(P/'monthly.csv'); old=pd.read_csv(P/'old_references.csv'); ref=pd.read_csv(P/'revised_references.csv'); prev=pd.read_csv(P/'previous_selection.csv')
+keys=['source','gas','month']; assert len(c)==216 and c.config.is_unique and len(q)==224 and q.passed.all(); assert len(ref)==72 and not ref.duplicated(keys).any() and ref.approved.eq(0).all() and (ref.vd>0).all(); assert len(m)==224*60 and not m.duplicated(['config','gas','month']).any(); assert np.isfinite(m.vd).all()
+ref=ref.merge(old[keys+['vd','reading_tolerance_cm_s']],on=keys,suffixes=('','_oldfile'),validate='one_to_one'); assert np.allclose(ref.old_vd,ref.vd_oldfile)
+ids=c.config.tolist(); groups=list(ref.sort_values(keys).groupby(['source','gas'])); b=np.stack([v.vd.values for k,v in groups]); tol=np.stack([v.reading_tolerance_cm_s.values for k,v in groups]); sims=np.stack([m[m.config==i].pivot(index='gas',columns='month',values='vd').loc[[g for (s,g),v in groups]].values for i in ids]); e=sims-b; nrm=100*np.sqrt((e**2).mean(2))/b.mean(1); bias=100*e.mean(2)/b.mean(1); r=((sims-sims.mean(2,keepdims=True))*(b-b.mean(1,keepdims=True))).mean(2)/(sims.std(2)*b.std(1)); strict=(abs(bias)<=15)&(nrm<=25)&(r>=.8); exp=(abs(bias)<=30)&(nrm<=40)&(r>=.6)
+rows=[]
+for i,k in enumerate(ids):
+ for j,((source,gas),_) in enumerate(groups):
+  s=sims[i,j]; z=b[j]; d=s-z; rows.append(dict(config=k,source=source,gas=gas,NMB=bias[i,j],NRMSE=nrm[i,j],r=r[i,j],MAE=abs(d).mean(),RMSE=np.sqrt((d*d).mean()),MFB=200*np.mean(d/(s+z)),MFE=200*np.mean(abs(d)/(s+z)),FAC2=100*np.mean((s/z>=.5)&(s/z<=2))))
+pd.DataFrame(rows).to_csv(P/'metrics_REVIEW.csv',index=False)
+t=c.copy(); t['worst_NRMSE']=nrm.max(1);t['mean_NRMSE']=nrm.mean(1);t['strict_count']=strict.sum(1);t['exploratory_count']=exp.sum(1);t['pareto']=[not np.any(np.all(nrm<=v,axis=1)&np.any(nrm<v,axis=1)) for v in nrm];t['constrained']=(t.floor<=.1)&(t.bvpd<=.3)&(t.cutfactor==1)&t.dew; u=[j for j,((s,g),_) in enumerate(groups) if g in ['NO2','NH3','HNO3']];t['urban_worst']=nrm[:,u].max(1);t['urban_mean']=nrm[:,u].mean(1);t=t.merge(q,on='config');t=t.merge(prev[['config','worst_NRMSE','mean_NRMSE']].rename(columns={'worst_NRMSE':'old_worst','mean_NRMSE':'old_mean'}),on='config');t=t.sort_values(['worst_NRMSE','mean_NRMSE','config']);t['rank']=np.arange(1,217);t['old_rank']=t.old_worst.rank(method='min').astype(int);t.to_csv(P/'selection_REVIEW.csv',index=False)
+mask=c.config.isin(t[t.constrained].config).to_numpy(); rng=np.random.default_rng(23); wins=np.zeros(216,int);wc=wins.copy()
+for _ in range(2000):
+ z=b+rng.uniform(-1,1,b.shape)*tol; a=100*np.sqrt(((sims-z)**2).mean(2))/z.mean(1); w=a.max(1); wins[np.lexsort((a.mean(1),w))[0]]+=1; ix=np.where(mask)[0];wc[ix[np.lexsort((a[ix].mean(1),w[ix]))[0]]]+=1
+w=pd.DataFrame({'config':ids,'wins_all':wins,'wins_constrained':wc});w.to_csv(P/'reading_sensitivity.csv',index=False)
+print('strict exploratory pareto constrained',sum(t.strict_count==6),sum(t.exploratory_count==6),sum(t.pareto),sum(mask));print(t.head(3).to_string(index=False));print(t[t.constrained].head(3).to_string(index=False));print(t.sort_values('urban_worst').head(1).to_string(index=False));print(w.sort_values('wins_all',ascending=False).head());print(w.sort_values('wins_constrained',ascending=False).head());print(pd.DataFrame(rows).query('config in @k') if False else pd.DataFrame(rows).query('config in ["F-U10-AD-B30-M000-C10-W1","F-U15-AD-B40-M000-C10-W1"]').to_string(index=False))
